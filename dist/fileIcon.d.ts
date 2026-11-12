@@ -1,0 +1,10 @@
+import type { IconDefinition } from "@fortawesome/fontawesome-svg-core";
+import { type FileCategory, type FileTypeExtensions } from "./constants";
+export declare const FILE_ICON_REGISTRY: Readonly<Record<FileCategory, IconDefinition>>;
+export declare const GENERIC_FILE_ICON: IconDefinition;
+export declare const FOLDER_ICON: IconDefinition;
+export declare const FOLDER_OPEN_ICON: IconDefinition;
+export declare function getFileIcon(extension: string): IconDefinition;
+export declare function getFileIcon(extensions: FileTypeExtensions, extension: string): IconDefinition;
+export declare const fileIconFor: (fileName: string, extensions?: FileTypeExtensions) => IconDefinition;
+export declare const FILE_ICONS: readonly IconDefinition[];

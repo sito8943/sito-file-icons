@@ -1,0 +1,47 @@
+{
+  "name": "@sito/file-icons",
+  "version": "0.1.0",
+  "description": "Framework-agnostic file-type categories, FontAwesome file icons and category colours for Sito applications",
+  "author": "Sito",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sito8943/sito-file-icons.git"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.34.4",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "prepublishOnly": "pnpm build",
+    "pretest": "pnpm build",
+    "test": "node --test test/*.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@fortawesome/fontawesome-svg-core": "^7.2.0",
+    "@fortawesome/free-solid-svg-icons": "^7.2.0"
+  },
+  "devDependencies": {
+    "@fortawesome/fontawesome-svg-core": "^7.2.0",
+    "@fortawesome/free-solid-svg-icons": "^7.2.0",
+    "@rollup/plugin-typescript": "^12.0.0",
+    "rollup": "^4.0.0",
+    "tslib": "^2.8.0",
+    "typescript": "^6.0.0"
+  }
+}
